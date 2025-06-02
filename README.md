@@ -105,6 +105,7 @@ open-webui serve
 
 ```
 cd backend
+copy .env.example .env
 pip install -r requirements.txt
 uvicorn app:app --reload
 ```
@@ -113,6 +114,7 @@ uvicorn app:app --reload
 
 ```
 cd frontend
+copy .env.js.example .env.js
 python -m http.server 8081
 ```
 

@@ -9,7 +9,13 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
-    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDSxAwytMkFHNR8f098hdBkLq8v_M-BxqM&libraries=places"></script>
+    <script src="env.js"></script>
+    <script>
+      // Load Google Maps with API key from env.js
+      const script = document.createElement("script");
+      script.src = `https://maps.googleapis.com/maps/api/js?key=${window.ENV.GOOGLE_MAPS_API_KEY}&libraries=places`;
+      document.head.appendChild(script);
+    </script>
   </head>
   <body>
     <div class="container">
