@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HeyPico AI - Local LLM with Maps</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDSxAwytMkFHNR8f098hdBkLq8v_M-BxqM&libraries=places"></script>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>🤖 HeyPico AI Assistant</h1>
+        <p>Tanya saya tentang tempat makan, wisata, atau apapun!</p>
+      </header>
+
+      <div class="main-content">
+        <div class="chat-container">
+          <div id="chat-messages" class="chat-messages">
+            <div class="message assistant">
+              <div class="message-content">
+                Halo! Saya asisten AI HeyPico. Saya bisa membantu Anda mencari
+                restoran, kafe, tempat wisata, dan lokasi menarik lainnya.
+                Silakan tanya saya!
+              </div>
+            </div>
+          </div>
+
+          <div class="input-container">
+            <input
+              type="text"
+              id="user-input"
+              placeholder="Contoh: Cari restoran sushi terbaik di Jakarta..."
+              autocomplete="off"
+            />
+            <button id="send-btn" onclick="sendMessage()">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M22 2L11 13"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M22 2L15 22L11 13L2 9L22 2Z"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="map-container">
+          <div id="map"></div>
+          <div id="location-list" class="location-list"></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
