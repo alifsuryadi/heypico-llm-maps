@@ -41,6 +41,10 @@ cd heypico-llm-maps
 cd backend
 copy .env.example .env
 cd ..
+
+cd frontend
+copy .env.js.example .env.js
+cd ..
 # Edit backend/.env with your API keys
 
 # Run setup script
